@@ -6,6 +6,17 @@ coding, scientific visualisation, physics and procedural generation.
 
 Click **Use this template** on GitHub to make a new repository from it, or download it as a ZIP.
 
+Or let the script `ivf2_new_project.py` from ivf2 make the project: it downloads this template,
+puts your project name in everything and switches on the optional libraries you choose. It
+needs only Python 3.9 or newer, opens a window if Qt for Python is installed and asks in the
+terminal otherwise; `--help` lists its options, such as `--ivf2-source` for building ivf2 from a
+clone of its repository:
+
+```
+curl -O https://raw.githubusercontent.com/jonaslindemann/ivf2/main/tools/ivf2_new_project.py
+python ivf2_new_project.py
+```
+
 ## What you need
 
 - CMake 3.24 or newer and a C++23 compiler: Visual Studio 2022 or newer, GCC 13+, Clang 17+ or
