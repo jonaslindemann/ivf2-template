@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "ivf2-app",
+  "version": "0.1.0",
+  "description": "An application built with ivf2",
+  "dependencies": [
+    "ivf2"
+  ],
+  "features": {
+    "vis": {
+      "description": "Scientific visualisation (ivf2::vis)",
+      "dependencies": [{ "name": "ivf2", "features": ["vis"] }]
+    },
+    "physics": {
+      "description": "Rigid body physics (ivf2::physics)",
+      "dependencies": [{ "name": "ivf2", "features": ["physics"] }]
+    },
+    "proc": {
+      "description": "Procedural generation (ivf2::proc)",
+      "dependencies": [{ "name": "ivf2", "features": ["proc"] }]
+    },
+    "music": {
+      "description": "Scenes driven by a song (ivf2::music)",
+      "dependencies": [{ "name": "ivf2", "features": ["music"] }]
+    }
+  }
+}

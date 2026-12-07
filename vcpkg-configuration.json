@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg-configuration.schema.json",
+  "default-registry": {
+    "kind": "builtin",
+    "baseline": "0e54c56a29db185d784a3afeb864b8ca822c1866"
+  },
+  "registries": [
+    {
+      "kind": "git",
+      "repository": "https://github.com/jonaslindemann/ivf2",
+      "baseline": "d585918d94c800ff862681cb7e767fa37f560f64",
+      "packages": ["ivf2"]
+    }
+  ]
+}
