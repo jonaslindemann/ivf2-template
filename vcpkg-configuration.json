@@ -8,7 +8,7 @@
     {
       "kind": "git",
       "repository": "https://github.com/jonaslindemann/ivf2",
-      "baseline": "d585918d94c800ff862681cb7e767fa37f560f64",
+      "baseline": "fc3d2bd4a62750dac97be927e0ff6d61bee36713",
       "packages": ["ivf2"]
     }
   ]
